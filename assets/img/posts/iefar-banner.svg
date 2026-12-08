@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">IEFAR: High-Frequency Financial Stress Indicator</title>
+  <desc id="desc">Conceptual schematic showing five financial market dimensions and economic news converging into a stylized composite stress signal.</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f3f6f4"/>
+      <stop offset="100%" stop-color="#dfe9e4"/>
+    </linearGradient>
+    <linearGradient id="topbar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1f6f5c"/>
+      <stop offset="72%" stop-color="#2c846f"/>
+      <stop offset="100%" stop-color="#a8611f"/>
+    </linearGradient>
+    <linearGradient id="areaFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1f6f5c" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#1f6f5c" stop-opacity="0.02"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <rect x="0" y="0" width="1280" height="12" fill="url(#topbar)"/>
+
+  <!-- Subtle background grid -->
+  <g stroke="#d2ddd8" stroke-width="1" opacity="0.55">
+    <line x1="0" y1="180" x2="1280" y2="180"/>
+    <line x1="0" y1="360" x2="1280" y2="360"/>
+    <line x1="0" y1="540" x2="1280" y2="540"/>
+    <line x1="320" y1="12" x2="320" y2="720"/>
+    <line x1="640" y1="12" x2="640" y2="720"/>
+    <line x1="960" y1="12" x2="960" y2="720"/>
+  </g>
+
+  <!-- Header -->
+  <text x="76" y="88" font-family="IBM Plex Mono, monospace" font-size="18" font-weight="500" letter-spacing="2" fill="#1f6f5c">
+    HIGH-FREQUENCY COMPOSITE INDEX · NOWCASTING
+  </text>
+  <text x="76" y="148" font-family="Bricolage Grotesque, IBM Plex Sans, Arial, sans-serif" font-size="56" font-weight="700" fill="#15201c">
+    IEFAR
+  </text>
+  <text x="268" y="146" font-family="IBM Plex Sans, Arial, sans-serif" font-size="26" font-weight="500" fill="#4f6059">
+    Financial Stress Indicator for Argentina
+  </text>
+
+  <!-- Left column: Market blocks + News -->
+  <text x="76" y="218" font-family="IBM Plex Mono, monospace" font-size="15" fill="#5b6963">
+    INPUT DIMENSIONS
+  </text>
+
+  <g font-family="IBM Plex Sans, Arial, sans-serif" font-size="19" font-weight="600">
+    <rect x="76" y="238" width="272" height="54" rx="10" fill="#ffffff" stroke="#c8d6d0" stroke-width="1.5"/>
+    <circle cx="104" cy="265" r="6" fill="#1f6f5c"/>
+    <text x="122" y="272" fill="#15201c">Foreign Exchange</text>
+
+    <rect x="76" y="306" width="272" height="54" rx="10" fill="#ffffff" stroke="#c8d6d0" stroke-width="1.5"/>
+    <circle cx="104" cy="333" r="6" fill="#2b7e6a"/>
+    <text x="122" y="340" fill="#15201c">Sovereign Debt</text>
+
+    <rect x="76" y="374" width="272" height="54" rx="10" fill="#ffffff" stroke="#c8d6d0" stroke-width="1.5"/>
+    <circle cx="104" cy="401" r="6" fill="#3a8e79"/>
+    <text x="122" y="408" fill="#15201c">Interest Rates</text>
+
+    <rect x="76" y="442" width="272" height="54" rx="10" fill="#ffffff" stroke="#c8d6d0" stroke-width="1.5"/>
+    <circle cx="104" cy="469" r="6" fill="#4f9d89"/>
+    <text x="122" y="476" fill="#15201c">Liquidity</text>
+
+    <rect x="76" y="510" width="272" height="54" rx="10" fill="#ffffff" stroke="#c8d6d0" stroke-width="1.5"/>
+    <circle cx="104" cy="537" r="6" fill="#63ab98"/>
+    <text x="122" y="544" fill="#15201c">Equities</text>
+
+    <rect x="76" y="586" width="272" height="54" rx="10" fill="#fdf8f3" stroke="#e4c6a8" stroke-width="1.5"/>
+    <circle cx="104" cy="613" r="6" fill="#a8611f"/>
+    <text x="122" y="620" fill="#7c4514">Economic News (NLP)</text>
+  </g>
+
+  <!-- Connecting curves -->
+  <g fill="none" stroke-width="2.5" opacity="0.72">
+    <path d="M 348 265 C 415 265, 425 395, 490 422" stroke="#1f6f5c"/>
+    <path d="M 348 333 C 412 333, 425 410, 490 428" stroke="#2b7e6a"/>
+    <path d="M 348 401 C 412 401, 425 426, 490 434" stroke="#3a8e79"/>
+    <path d="M 348 469 C 412 469, 425 442, 490 440" stroke="#4f9d89"/>
+    <path d="M 348 537 C 415 537, 425 458, 490 446" stroke="#63ab98"/>
+    <path d="M 348 613 C 425 613, 435 478, 490 456" stroke="#a8611f" stroke-dasharray="7 6"/>
+  </g>
+
+  <!-- Right panel: Stylized schematic signal (purely illustrative) -->
+  <rect x="494" y="244" width="714" height="402" rx="14" fill="#15201c" opacity="0.06"/>
+  <rect x="490" y="238" width="714" height="402" rx="14" fill="#ffffff" stroke="#c8d6d0" stroke-width="1.5"/>
+  <circle cx="490" cy="436" r="7" fill="#1f6f5c"/>
+
+  <text x="526" y="280" font-family="IBM Plex Mono, monospace" font-size="15" fill="#5b6963">
+    SCHEMATIC DAILY STRESS SIGNAL
+  </text>
+  <rect x="1038" y="260" width="132" height="28" rx="14" fill="#f5e7d8"/>
+  <text x="1104" y="279" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="13" font-weight="500" fill="#a8611f">
+    IN PROGRESS
+  </text>
+
+  <!-- Stylized episode bands -->
+  <rect x="655" y="308" width="66" height="270" rx="4" fill="#f5e7d8" opacity="0.65"/>
+  <rect x="935" y="308" width="84" height="270" rx="4" fill="#f5e7d8" opacity="0.65"/>
+
+  <!-- Subtle horizontal guide lines -->
+  <g stroke="#e5ece8" stroke-width="1.5">
+    <line x1="526" y1="360" x2="1168" y2="360"/>
+    <line x1="526" y1="438" x2="1168" y2="438"/>
+    <line x1="526" y1="516" x2="1168" y2="516"/>
+    <line x1="526" y1="578" x2="1168" y2="578" stroke="#c8d6d0"/>
+  </g>
+
+  <!-- Dashed threshold -->
+  <line x1="526" y1="406" x2="1168" y2="406" stroke="#a8611f" stroke-width="2" stroke-dasharray="8 6" opacity="0.8"/>
+  <text x="1164" y="396" text-anchor="end" font-family="IBM Plex Mono, monospace" font-size="13" fill="#a8611f">
+    stress threshold
+  </text>
+
+  <!-- Purely illustrative smooth waveform -->
+  <path d="M 526 516
+           C 555 510, 578 528, 608 508
+           C 635 490, 650 470, 668 395
+           C 680 342, 692 336, 706 402
+           C 722 478, 745 524, 780 518
+           C 815 512, 838 486, 868 498
+           C 898 510, 918 484, 942 418
+           C 962 362, 980 330, 998 378
+           C 1018 432, 1038 504, 1072 512
+           C 1102 518, 1134 494, 1168 474
+           L 1168 578 L 526 578 Z"
+        fill="url(#areaFill)"/>
+
+  <path d="M 526 516
+           C 555 510, 578 528, 608 508
+           C 635 490, 650 470, 668 395
+           C 680 342, 692 336, 706 402
+           C 722 478, 745 524, 780 518
+           C 815 512, 838 486, 868 498
+           C 898 510, 918 484, 942 418
+           C 962 362, 980 330, 998 378
+           C 1018 432, 1038 504, 1072 512
+           C 1102 518, 1134 494, 1168 474"
+        fill="none" stroke="#1f6f5c" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Stylized nowcast segment (dashed warm line at right edge) -->
+  <path d="M 1110 505 C 1132 496, 1150 484, 1168 474"
+        fill="none" stroke="#a8611f" stroke-width="4" stroke-dasharray="6 6" stroke-linecap="round"/>
+  <circle cx="1168" cy="474" r="6" fill="#a8611f"/>
+
+  <!-- Footer legend inside card -->
+  <g font-family="IBM Plex Mono, monospace" font-size="13" fill="#5b6963">
+    <line x1="526" y1="612" x2="554" y2="612" stroke="#1f6f5c" stroke-width="3.5"/>
+    <text x="564" y="616">composite index</text>
+    <line x1="726" y1="612" x2="754" y2="612" stroke="#a8611f" stroke-width="3.5" stroke-dasharray="5 4"/>
+    <text x="764" y="616">real-time nowcast</text>
+  </g>
+</svg>

@@ -180,7 +180,7 @@ layout: null
               <h3>{{ item.title }}</h3>
               <span class="resume-period">{{ item.period }}</span>
             </div>
-            <span class="resume-subline">{{ item.type }} | {{ item.venue }}</span>
+            <span class="resume-subline">{{ item.type }} | {{ item.venue }}{% if item.url %} · <a href="{{ item.url | relative_url }}" target="_blank" rel="noreferrer">{{ item.url_label | default: 'Slides' }}</a>{% endif %}</span>
           </article>
         {% endfor %}
       </section>

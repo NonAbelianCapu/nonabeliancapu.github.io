@@ -4,7 +4,7 @@ education:
     period: Aug 2024 - Present
     notes:
       - "Thesis: Simulation-based validation of complex hybrid models, with application to the control of networked agents in socio-economic systems."
-      - "Advisor: Rodrigo Castro. Co-advisor: Sebastián Uchitel."
+      - "Advisor: Rodrigo Castro."
 
   - degree: Licenciatura in Physics (five-year degree)
     institution: National University of La Plata
@@ -46,6 +46,7 @@ industry_experience:
     bullets:
       - Built and maintain PulsoPBA, the bank's AI-based indicator of economic activity in the Province of Buenos Aires, published monthly.
       - Combines more than 1,200 daily banking variables with official statistics; currently being extended to sector-level indicators.
+      - Developing IEFAR, a daily financial stress indicator for Argentina combining market series and economic news (with CFI and FUNDACEN).
 
   - role: Data Scientist
     institution: Interinstitutional Center for Data Science (CID), with APER
@@ -95,6 +96,13 @@ conferences:
     type: Tutorial (accepted)
     title: "Learning Equations for Agent-Based Dynamics on Networks: A Hands-on SINDy Tutorial"
     venue: NetSci-X 2027 School, Hong Kong
+
+  - period: Dec 2026
+    type: Talk
+    title: "IEFAR: un indicador de estrés financiero de alta frecuencia para Argentina"
+    venue: III Workshop on Macroeconomic Data and Indicators (IIEP, UBA-CONICET), Buenos Aires
+    url: /assets/slides/iefar_workshop_iiep_2026.pdf
+    url_label: Slides (PDF)
 
   - period: Nov 2026
     type: Talk

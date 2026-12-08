@@ -10,7 +10,7 @@ Researcher and data scientist focused on computational modeling for socio-econom
 ## Education
 - **PhD in Computer Science** (in progress), University of Buenos Aires, Aug 2024 - Present  
   Thesis (current title in CONICET CV): *Validacion mediante simulacion para modelos hibridos complejos: aplicacion al control de agentes moviles en red*.  
-  Advisor: Rodrigo Castro. Co-advisor: Sebastian Uchitel.
+  Advisor: Rodrigo Castro.
 - **Lic. in Physics**, Universidad Nacional de La Plata, Mar 2016 - Nov 2023  
   GPA: 9.40/10.  
   Thesis: *Characterization of neuronal systems using short-time statistics*.  
@@ -51,7 +51,7 @@ Researcher and data scientist focused on computational modeling for socio-econom
 
 - Carreira-Munich, T.; Caputo Bugallo, A.; Szabo, C.; Castro, R. (2025).  
   *Complex Adaptive Systems Simulation Modeling: A Decade's Overview*.  
-  *Simulation: Transactions of the Society for Modeling and Simulation International* (in press).
+  *Simulation: Transactions of the Society for Modeling and Simulation International* (Submitted / under review (peer review in progress).
 
 ## Selected Presentations and Posters
 - **Oct 2025** - *Emergent wage Phillips curve in networks with local memory: an agent-based approach*.  

@@ -6,7 +6,7 @@ location: Buenos Aires, Argentina
 cv_pdf: /cv/CV_Caputo_Bugallo_EN.pdf
 tagline: PhD student at UBA-CONICET working on agent-based models of economic systems, interpretable surrogates of simulations and nowcasting with high-frequency data.
 summary:
-  - I am a CONICET doctoral fellow at the Institute of Computer Science (ICC, UBA-CONICET), working in <a href="https://sedlab.dc.uba.ar/" target="_blank" rel="noreferrer">SEDLab</a>, the Discrete Event Simulation Lab, with Rodrigo Castro and Sebastián Uchitel.
+  - I am a CONICET doctoral fellow at the Institute of Computer Science (ICC, UBA-CONICET), working in <a href="https://sedlab.dc.uba.ar/" target="_blank" rel="noreferrer">SEDLab</a>, the Discrete Event Simulation Lab, with Rodrigo Castro.
   - I build agent-based models of economic systems and the tools to study them, such as interpretable surrogates learned from simulations, calibration methods that tolerate noise, and machine learning on high-frequency data. I trained as a physicist at the National University of La Plata.
 
 links:
@@ -27,6 +27,8 @@ news:
   - date: Jan 2027
     text: "Poster and a hands-on SINDy tutorial at <a href=\"https://netscix2027.github.io/\" target=\"_blank\" rel=\"noreferrer\">NetSci-X 2027</a> in Hong Kong: <em>Learning Interpretable Macroscopic Laws for Agent-Based Dynamics on Networks</em>."
   - date: Dec 2026
+    text: "Presented <a href=\"/posts/iefar-financial-stress-indicator/\">IEFAR</a>, a daily financial stress indicator for Argentina, at the III Workshop on Macroeconomic Data and Indicators (IIEP, UBA-CONICET) · <a href=\"/assets/slides/iefar_workshop_iiep_2026.pdf\" target=\"_blank\" rel=\"noreferrer\">Slides (PDF)</a>."
+  - date: Dec 2026
     text: "Our paper on sparse ODE surrogates of agent-based models will be presented at the <a href=\"https://meetings.informs.org/wordpress/wsc2026/\" target=\"_blank\" rel=\"noreferrer\">2026 Winter Simulation Conference</a> in Glasgow."
   - date: Nov 2026
     text: "Talk at PyDay La Plata on <a href=\"https://www.bancoprovincia.com.ar/web/pulso_pba\" target=\"_blank\" rel=\"noreferrer\">PulsoPBA</a>, real-time nowcasting of economic activity with Python and neural networks."
@@ -44,8 +46,9 @@ research:
       - "Paper at the 2026 Winter Simulation Conference; poster and tutorial at NetSci-X 2027."
 
   - title: Nowcasting with high-frequency data
-    focus: "Machine-learning nowcasts of economic activity from more than 1,200 daily banking variables and official statistics, in production at Banco Provincia as PulsoPBA."
+    focus: "Machine-learning nowcasts of economic activity from more than 1,200 daily banking variables and official statistics (in production at Banco Provincia as PulsoPBA), alongside IEFAR, a daily financial stress indicator for Argentina combining market series and economic news."
     highlights:
-      - "Papers in <em>Estudios Económicos</em> and at ASAID (55th JAIIO)."
+      - "PulsoPBA: papers in <em>Estudios Económicos</em> and at ASAID (55th JAIIO)."
+      - "IEFAR: ongoing work with Banco Provincia, CFI and FUNDACEN; presented at the III Workshop on Macroeconomic Data and Indicators (IIEP, Dec 2026)."
 
 footer: Built with Jekyll from data files.
