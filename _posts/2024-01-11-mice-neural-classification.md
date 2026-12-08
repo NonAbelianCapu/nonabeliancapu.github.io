@@ -1,5 +1,6 @@
 ---
 title: Supervised Classification of neural states in mice
+published: false
 author: NonAbelianCapu
 date: 2024-01-11 14:00:00 +0800
 categories: [Research, Data Science]

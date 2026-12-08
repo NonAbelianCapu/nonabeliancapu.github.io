@@ -1,5 +1,6 @@
 ---
 title: Phase transitions in Hopfield Networks
+published: false
 author: NonAbelianCapu
 date: 2024-01-11 15:00:00 +0800
 categories: [Research, Physics]

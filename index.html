@@ -121,13 +121,30 @@ layout: null
 
       <section class="section" id="projects">
         <h2 class="section-title">Projects</h2>
+        {% assign professional_posts = "" | split: "" %}
+        {% assign personal_posts = "" | split: "" %}
+        {% for post in site.posts %}
+          {% if post.categories contains "Industry" %}
+            {% assign professional_posts = professional_posts | push: post %}
+          {% else %}
+            {% assign personal_posts = personal_posts | push: post %}
+          {% endif %}
+        {% endfor %}
+        {% assign show_group_titles = false %}
+        {% if professional_posts.size > 0 and personal_posts.size > 0 %}
+          {% assign show_group_titles = true %}
+        {% endif %}
         {% assign groups = "Professional,Personal" | split: "," %}
         {% for group in groups %}
-          <h3 class="section-intro">{{ group }}</h3>
+          {% if group == "Professional" %}
+            {% assign group_posts = professional_posts %}
+          {% else %}
+            {% assign group_posts = personal_posts %}
+          {% endif %}
+          {% if group_posts.size == 0 %}{% continue %}{% endif %}
+          {% if show_group_titles %}<h3 class="section-intro">{{ group }}</h3>{% endif %}
           <div class="posts-grid">
-            {% for post in site.posts %}
-              {% if post.categories contains "Industry" %}{% assign post_group = "Professional" %}{% else %}{% assign post_group = "Personal" %}{% endif %}
-              {% if post_group != group %}{% continue %}{% endif %}
+            {% for post in group_posts %}
               <article class="post-card">
                 <div class="project-media">
                   {% if post.image and post.image.path %}
